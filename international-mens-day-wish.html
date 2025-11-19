@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy International Men's Day</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Merriweather', serif;
+            background: linear-gradient(135deg, #e3f2fd 0%, #fce4ec 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            line-height: 1.8;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            text-align: center;
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #d32f2f;
+            margin-bottom: 30px;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .photo-container {
+            margin: 30px 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        #user-photo {
+            max-width: 300px;
+            width: 100%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease;
+        }
+
+        #user-photo:hover {
+            transform: scale(1.05);
+        }
+
+        .message {
+            font-size: 1.1rem;
+            color: #424242;
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .message em {
+            color: #d32f2f;
+            font-style: italic;
+            font-weight: 700;
+        }
+
+        .signature {
+            font-size: 1.2rem;
+            color: #1565c0;
+            margin-top: 40px;
+            font-weight: 400;
+            font-style: italic;
+        }
+
+        .heart {
+            display: inline-block;
+            animation: heartbeat 1.5s ease-in-out infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .message {
+                font-size: 1rem;
+            }
+
+            .signature {
+                font-size: 1rem;
+            }
+
+            #user-photo {
+                max-width: 250px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 25px 15px;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            .message {
+                font-size: 0.95rem;
+            }
+
+            .signature {
+                font-size: 0.95rem;
+            }
+
+            #user-photo {
+                max-width: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Happy International Men's Day, My Love! <span class="heart">❤</span></h1>
+        
+        <div class="photo-container">
+            <!-- INSTRUCTION: Replace the src attribute below with your actual image URL -->
+            <img id="user-photo" src="https://via.placeholder.com/300x400/e3f2fd/424242?text=Your+Photo+Here" alt="Your Photo">
+        </div>
+        
+        <div class="message">
+            <p>My love, I know you sometimes feel that little pang of missing the big ceremonies or the constant buzz of your friends. That feeling is totally valid. But please, look at what you are building now. You are absolutely <em>thriving</em> at your new job! Your brilliance, dedication, and effort are truly paying off. Never forget that <em>everyone</em> who loves you is utterly, profoundly proud of the man you are. You will achieve every single dream you hold. Thank you for being my rock and my inspiration. I am so lucky to be yours.</p>
+        </div>
+        
+        <div class="signature">
+            I love you more than all the stars, today and always!<br>
+            — Yours forever, [Your Name]
+        </div>
+    </div>
+</body>
+</html>
